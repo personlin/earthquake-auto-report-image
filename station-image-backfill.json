@@ -64,15 +64,15 @@
   "2026-12-28": {
     "20261228_RST01_EW.png": {
       "last_attempt": "2026-12-30",
-      "status": "pending"
+      "status": "completed"
     },
     "20261228_RST01_NS.png": {
       "last_attempt": "2026-12-30",
-      "status": "pending"
+      "status": "completed"
     },
     "20261228_RST01_UP.png": {
       "last_attempt": "2026-12-30",
-      "status": "pending"
+      "status": "completed"
     }
   }
 }
